@@ -1,0 +1,7 @@
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+solana
+solders
+aiohttp
+base58
+colorama
